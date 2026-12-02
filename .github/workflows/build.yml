@@ -1,5 +1,7 @@
 name: Build and Publish Project
+
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
